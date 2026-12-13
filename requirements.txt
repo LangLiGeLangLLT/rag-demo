@@ -4,3 +4,7 @@ langgraph
 langchain
 langchain-openai
 tavily-python
+langchain[openai]
+langchain-text-splitters
+requests
+numpy
