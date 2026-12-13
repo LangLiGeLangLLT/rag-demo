@@ -14,6 +14,8 @@ import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 
+load_dotenv()
+
 model = ChatOpenAI(
     api_key=os.getenv("ZHIPU_API_KEY"),
     base_url=os.getenv("ZHIPU_BASE_URL"),
