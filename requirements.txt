@@ -9,3 +9,4 @@ langchain-text-splitters
 requests
 numpy
 pypdf
+bs4
